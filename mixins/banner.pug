@@ -1,0 +1,4 @@
+mixin banner-item(item,index)
+    a(href=item.link class="block relative truncate rounded-[20px] sm:h-[289px] h-[190px] "+(index==1||index==2 ? "lg:col-span-2":""))
+        h3(class="absolute sm:top-[26px] top-[17px] sm:left-[36px] left-[24px] font-[700] sm:text-[36px] text-[24px] text-primary") #{item.title}
+        img(class="w-[100%] h-[100%] object-cover" src=item.image, alt="") 
